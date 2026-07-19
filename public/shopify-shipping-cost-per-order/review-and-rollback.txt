@@ -1,0 +1,28 @@
+SHOPIFY SHIPPING COST PER ORDER — SYNTHETIC REVIEW CONTROL
+
+This is a schema demonstration, not customer data, an accounting record, or a client result.
+
+Acceptance checks
+- Every real order identifier has been replaced with SYNTHETIC-ORDER-*
+- Customer, address, email, phone, tracking, payment, tax, and product fields are absent
+- One currency and one frozen date range are used
+- Label purchases, adjustments, refunds or credits remain separate source events
+- Net label cost arithmetic contains numbers only and no executable formulas
+- Every unexplained gap is HOLD, not zero-filled or guessed
+- A named business owner approves any management-reporting rule
+
+Stop conditions
+- A source field is unavailable or its meaning is unclear
+- Shopify Shipping and third-party label costs are mixed without a source flag
+- An adjustment or credit can arrive after the frozen window
+- Currency conversion, shipping tax, or accounting treatment needs professional judgment
+- Any row contains a real identity, order number, address, tracking number, payment data, credential, or private link
+
+Rollback
+1. Keep the original management report unchanged.
+2. Save the proposed reconciliation as a separate dated draft.
+3. Compare row counts, currency totals, and HOLD rows.
+4. Obtain owner review.
+5. If any acceptance check fails, discard the draft and restore the prior report.
+
+No production write, label purchase, label void, accounting entry, tax judgment, or Shopify-admin access is included.

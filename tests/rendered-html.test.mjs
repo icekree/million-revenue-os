@@ -97,6 +97,41 @@ test("keeps the public pronunciation proof fully synthetic", async () => {
   assert.match(gate, /The evaluator does not invent the target pronunciation/);
 });
 
+test("keeps the public shipping-cost proof fully synthetic and bounded", async () => {
+  const [page, sample, controls] = await Promise.all([
+    readFile(
+      new URL("app/shopify-shipping-cost-per-order/page.tsx", root),
+      "utf8",
+    ),
+    readFile(
+      new URL(
+        "public/shopify-shipping-cost-per-order/synthetic-reconciliation.csv",
+        root,
+      ),
+      "utf8",
+    ),
+    readFile(
+      new URL(
+        "public/shopify-shipping-cost-per-order/review-and-rollback.txt",
+        root,
+      ),
+      "utf8",
+    ),
+  ]);
+  assert.match(page, /USD 125 \/ CNY 900/);
+  assert.match(page, /Up to 30 fully redacted rows/);
+  assert.match(page, /No Shopify admin/);
+  assert.match(page, /not Shopify support, bookkeeping/);
+  assert.match(sample, /SYNTHETIC-ORDER-001/);
+  assert.match(sample, /HOLD/);
+  assert.match(controls, /Every real order identifier has been replaced/);
+  assert.match(controls, /No production write/);
+  assert.doesNotMatch(
+    `${page}\n${sample}\n${controls}`,
+    /fetch\(|XMLHttpRequest|FormData|localStorage|sessionStorage/,
+  );
+});
+
 test("contains only the intended public repository surface", async () => {
   const [readme, viteConfig, submissionPackage, answersText] = await Promise.all([
     readFile(new URL("README.md", root), "utf8"),

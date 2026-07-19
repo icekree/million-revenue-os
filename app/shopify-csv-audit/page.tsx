@@ -229,6 +229,9 @@ export default function ShopifyCsvAuditPage() {
         <p>这是导入风险体检，不是Shopify官方服务，也不保证搜索、销量或收入结果。</p>
         <div className="offer-footer-links">
           <Link href="/shopify-csv-checker">English checker</Link>
+          <Link href="/shopify-shipping-cost-per-order">
+            Shipping cost per order
+          </Link>
           <Link href="/offer">查看制造业询盘诊断</Link>
         </div>
       </footer>
