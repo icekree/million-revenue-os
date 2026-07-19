@@ -1,0 +1,22 @@
+FULLY SYNTHETIC FORMAT SAMPLE — NOT A CUSTOMER CASE OR REAL LEAD LIST
+
+Acceptance checks
+1. Every row has a current source URL, observed time, source state, duplicate key, decision, evidence label, and reason.
+2. Every keep decision is supported by a current primary source and a visible buyer or decision-maker signal.
+3. Reject and hold rows remain in the audit trail; weak evidence is never padded into a qualified lead.
+4. Duplicate rows point to the retained primary-source row.
+5. The handoff schema contains no private contact list, credential, customer record, or anonymous visitor identity.
+
+Stop conditions
+- A source requires login, paywall, CAPTCHA bypass, prohibited automation, or personal data.
+- A current primary page contradicts an aggregator, cached result, or opportunity label.
+- Fewer than 20 defensible rows exist inside the agreed source family.
+- The requested work expands beyond four hours, one source family, or the written acceptance boundary.
+
+Rollback
+- Do not write rejected or held rows to an outreach tool.
+- Revoke or disable the trial webhook before any production handoff.
+- Preserve the source snapshot and decision log, then remove only the trial output from downstream systems.
+- Resume only after the buyer confirms a narrower source, schema, and acceptance rule.
+
+This file demonstrates format and safeguards only. It does not prove demand, conversion, revenue, or a completed client engagement.

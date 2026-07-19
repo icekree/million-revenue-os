@@ -1,0 +1,23 @@
+FICTIONAL SHOPIFY CSV AUDIT SAMPLE
+This is not a customer case, Shopify export, or successful-import claim.
+
+BEFORE TEST
+[ ] Export and retain the current product data backup.
+[ ] Confirm the test uses a development store or a bounded merchant-approved subset.
+[ ] Keep every hold-list row outside the test file.
+[ ] Confirm media ownership and direct public access separately.
+
+TEST
+[ ] Import no more than 20 representative rows.
+[ ] Verify product count, Handles, variants, SKUs, images, and blank overwrite fields.
+[ ] Check app, theme, inventory-location, and fulfillment dependencies in the store.
+
+STOP
+[ ] Stop if products disappear, variants are recreated unexpectedly, images disconnect, inventory changes, or an unknown platform error appears.
+[ ] Do not expand the test merely because the CSV has no structural warnings.
+
+ROLLBACK
+[ ] Stop further imports.
+[ ] Preserve the platform error and activity-log evidence.
+[ ] Restore only through the merchant-approved store recovery path.
+[ ] Use the one included revision to update the reviewed copy or hold list after the bounded test.

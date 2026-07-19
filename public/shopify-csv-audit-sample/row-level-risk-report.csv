@@ -1,0 +1,6 @@
+source_line,severity,field,finding,recommended_action
+3,error,Option1 Value,Option name is present but value is blank,Hold until the merchant confirms the intended option value
+4,error,Handle,Handle is blank on a product row,Hold until the merchant confirms create or update identity
+5,error,Variant identity,Handle and option combination duplicate line 2,Hold both rows and choose one source of truth
+5,warning,Variant SKU,SKU duplicates line 2,Confirm whether inventory systems intentionally share this SKU
+6,warning,Image Src,Image URL has no https scheme,Verify ownership and direct public access before any correction

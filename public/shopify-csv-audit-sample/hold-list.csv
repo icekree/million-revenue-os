@@ -1,0 +1,5 @@
+source_line,hold_reason,merchant_decision_needed,import_status
+3,Missing Option1 Value,Confirm the intended option value,DO NOT IMPORT
+4,Missing Handle,Confirm whether this is a new product or an update and provide the intended Handle,DO NOT IMPORT
+5,Duplicate variant and SKU,Choose the source row and confirm inventory identity,DO NOT IMPORT
+6,Unverified image URL,Confirm media rights and a direct public https URL,DO NOT IMPORT

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://million-revenue-os.kreejin.chatgpt.site/sitemap.xml
