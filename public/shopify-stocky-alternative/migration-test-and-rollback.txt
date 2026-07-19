@@ -36,4 +36,3 @@ THIS FILE CONTAINS NO STORE, PRODUCT, SUPPLIER, PURCHASE-ORDER, CUSTOMER, PAYMEN
 - Reconcile the synthetic and first live test records before trying another path.
 
 This is an independent operating checklist, not Shopify support, app-vendor advice, accounting, tax, audit, or a guarantee of fit, continuity, savings, profit, sales, or revenue.
-
