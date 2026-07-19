@@ -157,7 +157,7 @@ export default function BuildWeekPage() {
           money, identity, or binding legal action.
         </p>
         <div>
-          <span>19 automated tests</span>
+          <span>20 automated tests</span>
           <span>dated commit history</span>
           <span>synthetic demo data</span>
           <span>production deployment</span>
