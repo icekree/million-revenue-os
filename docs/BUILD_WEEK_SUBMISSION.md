@@ -60,9 +60,9 @@ Target duration: 2 minutes 35 seconds.
 
 ## Final submission checklist
 
-- [ ] Production `/build-week` path deployed and verified.
+- [x] Production `/build-week` path deployed and verified.
 - [x] Public sanitized repository created, licensed, and build-tested from a fresh export.
-- [ ] README includes setup, sample data, Codex decisions, and GPT-5.6 contribution.
+- [x] README includes setup, sample data, Codex decisions, and GPT-5.6 contribution.
 - [x] Local video is under three minutes, has English audio, and visibly demonstrates the working product plus Codex and GPT-5.6.
 - [ ] Video is uploaded to YouTube with Public visibility and its URL is added to Devpost.
 - [ ] Devpost project has name, tagline, description, built-with list, live URL, repository URL, and video.
