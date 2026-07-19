@@ -9,11 +9,15 @@ import {
 const root = new URL("../", import.meta.url);
 
 test("exposes the Build Week judge path and all three decisions", async () => {
-  const [page, gate, readme, sitemap] = await Promise.all([
+  const [page, gate, readme, sitemap, inquiryForm] = await Promise.all([
     readFile(new URL("app/build-week/page.tsx", root), "utf8"),
     readFile(new URL("app/build-week/DecisionGate.tsx", root), "utf8"),
     readFile(new URL("README.md", root), "utf8"),
     readFile(new URL("public/sitemap.xml", root), "utf8"),
+    readFile(
+      new URL(".github/ISSUE_TEMPLATE/paid-diagnostic.yml", root),
+      "utf8",
+    ),
   ]);
 
   assert.match(page, /A revenue system/);
@@ -31,7 +35,14 @@ test("exposes the Build Week judge path and all three decisions", async () => {
     readme,
     /Neither offer requires customer lists, message contents, production credentials, or account access/,
   );
+  assert.match(readme, /open a paid diagnostic inquiry/);
+  assert.match(readme, /The issue is public/);
   assert.doesNotMatch(readme, /guaranteed revenue|guaranteed conversion/i);
+  assert.match(inquiryForm, /USD 75 or CNY 500/);
+  assert.match(inquiryForm, /This issue is public/);
+  assert.match(inquiryForm, /Do not attach a CSV/);
+  assert.match(inquiryForm, /not a guarantee of revenue, conversion, ranking/);
+  assert.doesNotMatch(inquiryForm, /password|secret|private key/i);
   assert.match(sitemap, /\/build-week/);
 });
 

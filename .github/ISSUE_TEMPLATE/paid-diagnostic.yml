@@ -1,0 +1,54 @@
+name: Paid diagnostic inquiry
+description: Request one fixed-scope USD 75 / CNY 500 diagnostic using public, non-sensitive facts only.
+title: "[Paid diagnostic inquiry] "
+labels:
+  - paid-diagnostic-inquiry
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include customer names, contact details, message contents, orders, supplier data, CSV files, credentials, API keys, private links, or URLs containing tokens.
+
+        Opening this issue does not create an order. Scope and fit are confirmed first; payment, invoicing, contracts, and the 24-hour delivery clock are handled separately.
+  - type: dropdown
+    id: service
+    attributes:
+      label: Diagnostic
+      options:
+        - Website enquiry / booking leakage diagnostic
+        - Shopify CSV pre-import audit
+    validations:
+      required: true
+  - type: input
+    id: public_url
+    attributes:
+      label: Public website or storefront URL
+      description: Use a normal public URL only. Do not paste preview links, admin links, tokens, or credentials.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: textarea
+    id: scope_facts
+    attributes:
+      label: Non-sensitive scope facts
+      description: For a website, describe the public enquiry entry points and one handoff delay. For CSV work, state the approximate product/variant count, whether it is a new import or overwrite, and the target date. Do not attach a CSV.
+      placeholder: Public entry points or redacted catalog size, intended change, and target date.
+    validations:
+      required: true
+  - type: dropdown
+    id: fixed_price
+    attributes:
+      label: Fixed-price acknowledgement
+      options:
+        - I understand the diagnostic is USD 75 or CNY 500 after scope confirmation.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Public-data and outcome boundaries
+      options:
+        - label: I have not included customer data, message contents, CSV files, private links, credentials, account access, or other sensitive information.
+          required: true
+        - label: I understand this is a fixed diagnostic, not a guarantee of revenue, conversion, ranking, import success, or a production fix.
+          required: true
