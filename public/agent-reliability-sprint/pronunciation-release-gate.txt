@@ -1,0 +1,44 @@
+SYNTHETIC PRONUNCIATION RELEASE GATE — NOT CUSTOMER DATA OR COMPLETED CLIENT WORK
+
+Boundary
+- Five invented name tokens and invented evidence references
+- No real person, recording, private dataset, model credential, or production access
+- The evaluator does not invent the target pronunciation
+- The buyer or named human reviewer supplies and approves the target evidence
+
+Frozen case fields
+- Name token and locale
+- Buyer-approved target evidence
+- Provider and model version
+- Observed state, confidence, and provenance
+- Human-review state and failure class
+
+Acceptance
+- Every case has buyer-approved target evidence and model provenance
+- Every locale matches the frozen case
+- Every confidence below the agreed threshold is held for human review
+- All NO-GO cases are resolved before release
+
+Stop conditions
+- A target pronunciation is missing or disputed
+- A real recording or private identity record is supplied
+- The provider or model version cannot be reproduced
+- The task expands into model training, identity inference, or a quality guarantee
+
+Rollback
+- Restore the last approved provider and model version
+- Preserve failed-case evidence without retaining private audio
+- Route disputed cases to the named human reviewer
+- Keep the release on HOLD until the frozen acceptance checks pass
+
+Synthetic result
+HOLD
+
+Reason
+- PRON-003 has no target provenance
+- PRON-004 used the wrong locale
+- PRON-002 remains below the frozen confidence threshold
+
+Rerun boundary
+- One rerun after one agreed scoped correction
+- No new dataset, production integration, private recording, or training claim

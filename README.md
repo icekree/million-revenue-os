@@ -24,6 +24,19 @@ The system never counts an email, page view, proposal, prize opportunity, or exp
 
 The judge path is public and requires no account, private data, paid API, or test credentials.
 
+## Paid diagnostic openings
+
+Two fixed-scope, 24-hour diagnostic slots are available this week:
+
+- [Website enquiry / booking leakage diagnostic](https://million-revenue-os.kreejin.chatgpt.site/booking-offer) — CNY 500 or USD 75.
+- [Shopify CSV pre-import audit](https://million-revenue-os.kreejin.chatgpt.site/shopify-csv-audit) — CNY 500 or USD 75.
+
+The website diagnostic needs only a public URL and four non-sensitive workflow facts. It returns an entry-point map, ownership and response-time gaps, five synthetic handoff tests, and a prioritized action and rollback checklist.
+
+The CSV audit covers one redacted product CSV with up to 1,000 data rows. Files are not sent through the public scanner, and the audit does not require Shopify credentials or perform a live import.
+
+Neither offer requires customer lists, message contents, production credentials, or account access. The diagnostics do not guarantee revenue, conversion, ranking, or a production fix.
+
 ## What is working
 
 - A 12-month confirmed-revenue trajectory and capital safety floor.

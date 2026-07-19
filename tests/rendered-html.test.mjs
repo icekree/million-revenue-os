@@ -23,6 +23,15 @@ test("exposes the Build Week judge path and all three decisions", async () => {
   assert.match(gate, /STOP/);
   assert.match(readme, /The system never counts an email, page view, proposal/);
   assert.match(readme, /The first project commit was created on July 17, 2026/);
+  assert.match(readme, /Paid diagnostic openings/);
+  assert.match(readme, /CNY 500 or USD 75/);
+  assert.match(readme, /up to 1,000 data rows/);
+  assert.match(readme, /do not guarantee revenue, conversion, ranking/);
+  assert.match(
+    readme,
+    /Neither offer requires customer lists, message contents, production credentials, or account access/,
+  );
+  assert.doesNotMatch(readme, /guaranteed revenue|guaranteed conversion/i);
   assert.match(sitemap, /\/build-week/);
 });
 
@@ -49,6 +58,32 @@ shirt,,Color,Red,SKU-1`;
     `${page}\n${scanner}`,
     /fetch\(|XMLHttpRequest|FormData|localStorage|sessionStorage/,
   );
+});
+
+test("keeps the public pronunciation proof fully synthetic", async () => {
+  const [page, matrix, gate] = await Promise.all([
+    readFile(new URL("app/agent-reliability-sprint/page.tsx", root), "utf8"),
+    readFile(
+      new URL(
+        "public/agent-reliability-sprint/pronunciation-evaluation-sample.csv",
+        root,
+      ),
+      "utf8",
+    ),
+    readFile(
+      new URL(
+        "public/agent-reliability-sprint/pronunciation-release-gate.txt",
+        root,
+      ),
+      "utf8",
+    ),
+  ]);
+
+  assert.match(page, /FULLY SYNTHETIC/);
+  assert.match(matrix, /FULLY_SYNTHETIC_NOT_CUSTOMER_DATA/);
+  assert.match(matrix, /buyer_approved_target_required/);
+  assert.match(gate, /SYNTHETIC PRONUNCIATION RELEASE GATE/);
+  assert.match(gate, /The evaluator does not invent the target pronunciation/);
 });
 
 test("contains only the intended public repository surface", async () => {

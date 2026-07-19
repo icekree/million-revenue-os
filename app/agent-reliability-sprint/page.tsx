@@ -172,6 +172,34 @@ export default function AgentReliabilitySprintPage() {
               Download the synthetic release gate
             </a>
           </div>
+          <div>
+            <span>03 / SPEECH EVAL SCHEMA</span>
+            <h3>Five synthetic cases for pronunciation reliability.</h3>
+            <p>
+              Provider-neutral CSV for expected evidence, provenance, confidence,
+              human review, failure class, and gate decision.
+            </p>
+            <a
+              href="/agent-reliability-sprint/pronunciation-evaluation-sample.csv"
+              download
+            >
+              Download the synthetic speech matrix
+            </a>
+          </div>
+          <div>
+            <span>04 / PRONUNCIATION GATE</span>
+            <h3>Evidence rules without pretending to be the phonetic authority.</h3>
+            <p>
+              A compact control sheet that leaves the approved target pronunciation
+              with the buyer or named human reviewer.
+            </p>
+            <a
+              href="/agent-reliability-sprint/pronunciation-release-gate.txt"
+              download
+            >
+              Download the pronunciation release gate
+            </a>
+          </div>
         </div>
       </section>
 
