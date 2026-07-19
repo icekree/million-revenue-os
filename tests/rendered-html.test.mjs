@@ -136,6 +136,35 @@ test("keeps the public shipping-cost proof fully synthetic and bounded", async (
   );
 });
 
+test("keeps the public Stocky migration proof synthetic and bounded", async () => {
+  const [page, matrix, controls] = await Promise.all([
+    readFile(new URL("app/shopify-stocky-alternative/page.tsx", root), "utf8"),
+    readFile(
+      new URL(
+        "public/shopify-stocky-alternative/workflow-acceptance-matrix.csv",
+        root,
+      ),
+      "utf8",
+    ),
+    readFile(
+      new URL(
+        "public/shopify-stocky-alternative/migration-test-and-rollback.txt",
+        root,
+      ),
+      "utf8",
+    ),
+  ]);
+  assert.match(page, /USD 99 \/ CNY 700/);
+  assert.match(page, /No Shopify or Stocky login/);
+  assert.match(page, /UNVERIFIED/);
+  assert.match(matrix, /TEST_WITH_SYNTHETIC_CASES/);
+  assert.match(controls, /THIS FILE CONTAINS NO STORE/);
+  assert.doesNotMatch(
+    `${page}\n${matrix}\n${controls}`,
+    /fetch\(|XMLHttpRequest|FormData|localStorage|sessionStorage/,
+  );
+});
+
 test("contains only the intended public repository surface", async () => {
   const [readme, viteConfig, submissionPackage, answersText] = await Promise.all([
     readFile(new URL("README.md", root), "utf8"),
@@ -152,4 +181,7 @@ test("contains only the intended public repository surface", async () => {
   assert.equal(answers.challenge_slug, "openai");
   assert.equal(answers.video_url, null);
   assert.equal(answers.custom_answers.length, 6);
+  await assert.rejects(
+    readFile(new URL("lib/shopifyShippingReconciliation.js", root), "utf8"),
+  );
 });

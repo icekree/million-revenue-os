@@ -18,6 +18,7 @@ body:
         - Website enquiry / booking leakage diagnostic
         - Shopify CSV pre-import audit
         - Shopify shipping cost per order reconciliation
+        - Shopify Stocky exit workflow fit check
     validations:
       required: true
   - type: input
@@ -32,7 +33,7 @@ body:
     id: scope_facts
     attributes:
       label: Non-sensitive scope facts
-      description: For a website, describe public enquiry entry points and one handoff delay. For CSV work, state the approximate product/variant count, import type, and target date. For shipping-cost work, state the Shopify plan if known, label source, date range, and which totals do not reconcile. Do not attach a CSV or export.
+      description: For a website, describe public enquiry entry points and one handoff delay. For CSV work, state the approximate product/variant count, import type, and target date. For shipping-cost work, state the Shopify plan if known, label source, date range, and which totals do not reconcile. For Stocky work, state approximate product, variant, PO, and vendor counts, tag consistency, and whether a test store exists. Do not attach a CSV or export.
       placeholder: Public entry points, redacted catalog size, or non-sensitive shipping-report facts.
     validations:
       required: true
@@ -44,6 +45,7 @@ body:
       options:
         - Website or CSV diagnostic — USD 75 or CNY 500 after scope confirmation.
         - Shipping-cost reconciliation — USD 125 or CNY 900 after scope confirmation.
+        - Stocky exit workflow fit check — USD 99 or CNY 700 after scope confirmation.
     validations:
       required: true
   - type: checkboxes

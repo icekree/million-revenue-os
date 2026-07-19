@@ -1,0 +1,39 @@
+STOCKY EXIT — SYNTHETIC TEST AND ROLLBACK
+Evidence retrieval date: 2026-07-20
+
+THIS FILE CONTAINS NO STORE, PRODUCT, SUPPLIER, PURCHASE-ORDER, CUSTOMER, PAYMENT, OR CREDENTIAL DATA.
+
+1. PRESERVE BEFORE AUGUST 31, 2026
+- Export every Stocky historical purchase-order and stocktake report the business must retain.
+- Record supplier information through an owner-approved, non-sensitive process; Shopify says suppliers cannot be exported from Stocky.
+- Inventory every Stocky API or third-party integration that must stop or change.
+- Keep exports read-only. Do not overwrite or transform the only retained copy.
+
+2. WRITE ACCEPTANCE CRITERIA
+- Vendor selection works for an invented vendor.
+- Reorder or target-stock logic works for invented variants.
+- Tag filtering includes only the intended invented products.
+- Excluded odd-size or discontinued invented variants remain excluded.
+- A synthetic 2-to-12-unit PO can be created, revised, partially received, and closed.
+- Stock counts, barcode or label steps, transfers, exports, and audit history meet the owner's stated requirement.
+
+3. RUN ONLY SYNTHETIC CASES FIRST
+- Use a non-production test store when available.
+- Create invented products, variants, vendors, costs, tags, locations, and purchase orders.
+- Record PASS, FAIL, or UNVERIFIED for every acceptance criterion.
+- Do not infer PASS from an App Store description, review, screenshot, demo, or support promise.
+
+4. CUTOVER GATE
+- Every critical criterion is PASS or has an owner-approved manual fallback.
+- Historical evidence has a verified read-only copy.
+- The owner has documented the first live PO, receiving, count, transfer, and rollback checkpoints.
+- Pricing, limits, billing terms, data access, support, and cancellation terms were rechecked directly before installation or payment.
+
+5. STOP AND ROLLBACK
+- Stop on an unexplained inventory change, missing audit event, duplicate PO, incorrect receiving, failed transfer, broken export, or unexpected charge.
+- Disable the new workflow before expanding it.
+- Restore the last owner-approved operating procedure; do not overwrite platform history.
+- Reconcile the synthetic and first live test records before trying another path.
+
+This is an independent operating checklist, not Shopify support, app-vendor advice, accounting, tax, audit, or a guarantee of fit, continuity, savings, profit, sales, or revenue.
+

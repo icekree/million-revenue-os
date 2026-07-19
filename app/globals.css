@@ -947,6 +947,98 @@ footer p {
   background: #ffdbb7;
 }
 
+.stocky-offer-shell {
+  --offer-night: #0f2b1d;
+  --offer-paper: #f6f1e5;
+  --offer-lime: #d7ff3f;
+  --offer-coral: #ff6b45;
+}
+
+.stocky-offer-shell .shopify-evidence {
+  background: #f2a27f;
+}
+
+.stocky-comparison {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  padding: 1px;
+  background: var(--ink);
+}
+
+.stocky-comparison article {
+  display: flex;
+  min-height: 520px;
+  flex-direction: column;
+  padding: clamp(24px, 3vw, 40px);
+  background: var(--paper);
+}
+
+.stocky-comparison article:nth-child(2) {
+  background: var(--offer-lime);
+}
+
+.stocky-comparison article > span {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.stocky-comparison h3 {
+  margin: 56px 0 20px;
+  font-size: clamp(36px, 4vw, 62px);
+  letter-spacing: -0.06em;
+}
+
+.stocky-comparison strong {
+  min-height: 54px;
+  font-family: var(--font-geist-mono), monospace;
+  line-height: 1.5;
+}
+
+.stocky-comparison p {
+  color: #454740;
+  line-height: 1.62;
+}
+
+.stocky-comparison .stocky-boundary {
+  padding: 14px;
+  border: 1px solid var(--ink);
+  background: #ffe3a3;
+}
+
+.stocky-comparison a {
+  width: fit-content;
+  margin-top: auto;
+  border-bottom: 1px solid var(--ink);
+  font-weight: 800;
+}
+
+.stocky-comparison a:hover,
+.stocky-comparison a:focus-visible,
+.stocky-secondary-cta:hover,
+.stocky-secondary-cta:focus-visible {
+  color: var(--blue);
+  outline: none;
+}
+
+.stocky-source-note {
+  max-width: 760px;
+  margin: 24px 0 0 auto;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.stocky-secondary-cta {
+  display: block;
+  width: fit-content;
+  margin-top: 20px;
+  border-bottom: 1px solid currentColor;
+  color: var(--offer-paper);
+  font-weight: 750;
+}
+
 .reliability-trial-shell {
   --offer-night: #111a2a;
   --offer-paper: #f5f2e9;
@@ -2207,8 +2299,13 @@ footer p {
   .offer-fit,
   .offer-process ol,
   .agent-evidence-grid,
-  .error-guide-steps {
+  .error-guide-steps,
+  .stocky-comparison {
     grid-template-columns: 1fr;
+  }
+
+  .stocky-comparison article {
+    min-height: 420px;
   }
 
   .offer-fit > div {

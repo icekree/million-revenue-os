@@ -52,6 +52,7 @@ export default function Home() {
           <Link href="/shopify-csv-audit">Shopify CSV导入前体检</Link>
           <Link href="/shopify-products-active-not-showing">Shopify商品缺失诊断</Link>
           <Link href="/shopify-shipping-cost-per-order">Shopify逐单运费成本</Link>
+          <Link href="/shopify-stocky-alternative">Stocky退出迁移清单</Link>
           <Link href="/build-week">OpenAI Build Week demo</Link>
           <Link href="/agent-reliability-sprint">$1,500 agent reliability sprint</Link>
           <Link href="/paid-trial">$150 evidence-first reliability trial</Link>

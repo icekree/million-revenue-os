@@ -31,12 +31,15 @@ Three fixed-scope, 24-hour diagnostics are available:
 - [Website enquiry / booking leakage diagnostic](https://million-revenue-os.kreejin.chatgpt.site/booking-offer) — CNY 500 or USD 75.
 - [Shopify CSV pre-import audit](https://million-revenue-os.kreejin.chatgpt.site/shopify-csv-audit) — CNY 500 or USD 75.
 - [Shopify shipping cost per order reconciliation](https://million-revenue-os.kreejin.chatgpt.site/shopify-shipping-cost-per-order) — CNY 900 or USD 125.
+- [Shopify Stocky exit workflow fit check](https://million-revenue-os.kreejin.chatgpt.site/shopify-stocky-alternative) — CNY 700 or USD 99.
 
 Buyers who are comfortable sharing only public, non-sensitive scoping facts can [open a paid diagnostic inquiry](https://github.com/icekree/million-revenue-os/issues/new?template=paid-diagnostic.yml). The issue is public: do not attach a CSV or include customer data, message contents, private links, credentials, or account access.
 
 The website diagnostic needs only a public URL and four non-sensitive workflow facts. It returns an entry-point map, ownership and response-time gaps, five synthetic handoff tests, and a prioritized action and rollback checklist.
 
 The CSV audit covers one redacted product CSV with up to 1,000 data rows. Files are not sent through the public scanner, and the audit does not require Shopify credentials or perform a live import.
+
+The Stocky fit check compares Shopify native inventory, EZstock, and Supremo using aggregate scale facts and a fully synthetic test plan. It does not require Shopify or Stocky access, exports, product or supplier lists, app installation, or production changes.
 
 The shipping-cost reconciliation covers up to 30 fully redacted rows. Scope starts with a public storefront URL, plan if known, label source, date range, and the totals that do not reconcile; do not attach an export.
 
