@@ -1,5 +1,5 @@
 name: Paid diagnostic inquiry
-description: Request one fixed-scope USD 75 / CNY 500 diagnostic using public, non-sensitive facts only.
+description: Request one fixed-scope diagnostic using public, non-sensitive facts only.
 title: "[Paid diagnostic inquiry] "
 labels:
   - paid-diagnostic-inquiry
@@ -17,6 +17,7 @@ body:
       options:
         - Website enquiry / booking leakage diagnostic
         - Shopify CSV pre-import audit
+        - Shopify shipping cost per order reconciliation
     validations:
       required: true
   - type: input
@@ -31,16 +32,18 @@ body:
     id: scope_facts
     attributes:
       label: Non-sensitive scope facts
-      description: For a website, describe the public enquiry entry points and one handoff delay. For CSV work, state the approximate product/variant count, whether it is a new import or overwrite, and the target date. Do not attach a CSV.
-      placeholder: Public entry points or redacted catalog size, intended change, and target date.
+      description: For a website, describe public enquiry entry points and one handoff delay. For CSV work, state the approximate product/variant count, import type, and target date. For shipping-cost work, state the Shopify plan if known, label source, date range, and which totals do not reconcile. Do not attach a CSV or export.
+      placeholder: Public entry points, redacted catalog size, or non-sensitive shipping-report facts.
     validations:
       required: true
   - type: dropdown
     id: fixed_price
     attributes:
       label: Fixed-price acknowledgement
+      description: Select the price that matches the diagnostic above. A mismatch is clarified before any order or payment.
       options:
-        - I understand the diagnostic is USD 75 or CNY 500 after scope confirmation.
+        - Website or CSV diagnostic — USD 75 or CNY 500 after scope confirmation.
+        - Shipping-cost reconciliation — USD 125 or CNY 900 after scope confirmation.
     validations:
       required: true
   - type: checkboxes
@@ -48,7 +51,7 @@ body:
     attributes:
       label: Public-data and outcome boundaries
       options:
-        - label: I have not included customer data, message contents, CSV files, private links, credentials, account access, or other sensitive information.
+        - label: I have not included customer or order data, message contents, CSV/export files, tracking or payment data, private links, credentials, account access, or other sensitive information.
           required: true
-        - label: I understand this is a fixed diagnostic, not a guarantee of revenue, conversion, ranking, import success, or a production fix.
+        - label: I understand this is a fixed diagnostic, not a guarantee of savings, margin, profit, revenue, conversion, ranking, import success, or a production fix.
           required: true

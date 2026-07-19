@@ -29,19 +29,23 @@ test("exposes the Build Week judge path and all three decisions", async () => {
   assert.match(readme, /The first project commit was created on July 17, 2026/);
   assert.match(readme, /Paid diagnostic openings/);
   assert.match(readme, /CNY 500 or USD 75/);
+  assert.match(readme, /CNY 900 or USD 125/);
   assert.match(readme, /up to 1,000 data rows/);
-  assert.match(readme, /do not guarantee revenue, conversion, ranking/);
+  assert.match(readme, /up to 30 fully redacted rows/);
+  assert.match(readme, /do not guarantee savings, margin, profit, revenue/);
   assert.match(
     readme,
-    /Neither offer requires customer lists, message contents, production credentials, or account access/,
+    /None of the offers requires customer lists, message contents, production credentials, or account access/,
   );
   assert.match(readme, /open a paid diagnostic inquiry/);
   assert.match(readme, /The issue is public/);
   assert.doesNotMatch(readme, /guaranteed revenue|guaranteed conversion/i);
-  assert.match(inquiryForm, /USD 75 or CNY 500/);
+  assert.match(inquiryForm, /Website or CSV diagnostic — USD 75 or CNY 500/);
+  assert.match(inquiryForm, /Shipping-cost reconciliation — USD 125 or CNY 900/);
+  assert.match(inquiryForm, /Shopify shipping cost per order reconciliation/);
   assert.match(inquiryForm, /This issue is public/);
-  assert.match(inquiryForm, /Do not attach a CSV/);
-  assert.match(inquiryForm, /not a guarantee of revenue, conversion, ranking/);
+  assert.match(inquiryForm, /Do not attach a CSV or export/);
+  assert.match(inquiryForm, /not a guarantee of savings, margin, profit, revenue/);
   assert.doesNotMatch(inquiryForm, /password|secret|private key/i);
   assert.match(sitemap, /\/build-week/);
 });

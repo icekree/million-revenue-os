@@ -26,10 +26,11 @@ The judge path is public and requires no account, private data, paid API, or tes
 
 ## Paid diagnostic openings
 
-Two fixed-scope, 24-hour diagnostic slots are available this week:
+Three fixed-scope, 24-hour diagnostics are available:
 
 - [Website enquiry / booking leakage diagnostic](https://million-revenue-os.kreejin.chatgpt.site/booking-offer) — CNY 500 or USD 75.
 - [Shopify CSV pre-import audit](https://million-revenue-os.kreejin.chatgpt.site/shopify-csv-audit) — CNY 500 or USD 75.
+- [Shopify shipping cost per order reconciliation](https://million-revenue-os.kreejin.chatgpt.site/shopify-shipping-cost-per-order) — CNY 900 or USD 125.
 
 Buyers who are comfortable sharing only public, non-sensitive scoping facts can [open a paid diagnostic inquiry](https://github.com/icekree/million-revenue-os/issues/new?template=paid-diagnostic.yml). The issue is public: do not attach a CSV or include customer data, message contents, private links, credentials, or account access.
 
@@ -37,7 +38,9 @@ The website diagnostic needs only a public URL and four non-sensitive workflow f
 
 The CSV audit covers one redacted product CSV with up to 1,000 data rows. Files are not sent through the public scanner, and the audit does not require Shopify credentials or perform a live import.
 
-Neither offer requires customer lists, message contents, production credentials, or account access. The diagnostics do not guarantee revenue, conversion, ranking, or a production fix.
+The shipping-cost reconciliation covers up to 30 fully redacted rows. Scope starts with a public storefront URL, plan if known, label source, date range, and the totals that do not reconcile; do not attach an export.
+
+None of the offers requires customer lists, message contents, production credentials, or account access. The diagnostics do not guarantee savings, margin, profit, revenue, conversion, ranking, or a production fix.
 
 ## What is working
 
