@@ -52,14 +52,19 @@ shirt,,Color,Red,SKU-1`;
 });
 
 test("contains only the intended public repository surface", async () => {
-  const [readme, viteConfig, submissionPackage] = await Promise.all([
+  const [readme, viteConfig, submissionPackage, answersText] = await Promise.all([
     readFile(new URL("README.md", root), "utf8"),
     readFile(new URL("vite.config.ts", root), "utf8"),
     readFile(new URL("docs/BUILD_WEEK_SUBMISSION.md", root), "utf8"),
+    readFile(new URL("docs/BUILD_WEEK_CUSTOM_ANSWERS.json", root), "utf8"),
   ]);
+  const answers = JSON.parse(answersText);
 
   assert.match(readme, /MIT/);
   assert.doesNotMatch(viteConfig, /\.openai\/hosting\.json/);
   assert.match(viteConfig, /binding: "DB"/);
   assert.match(submissionPackage, /Do not perform the final Devpost submission/);
+  assert.equal(answers.challenge_slug, "openai");
+  assert.equal(answers.video_url, null);
+  assert.equal(answers.custom_answers.length, 6);
 });

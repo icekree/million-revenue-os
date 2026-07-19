@@ -70,3 +70,16 @@ Target duration: 2 minutes 35 seconds.
 - [ ] Final submission is not a draft.
 - [ ] Owner confirms official rules immediately before final submission.
 - [ ] If a prize is won, identity, bank, tax, affidavit, and any W-8BEN action re-enter the P0 queue.
+
+## Exact Devpost custom answers
+
+The machine-readable payload is in `docs/BUILD_WEEK_CUSTOM_ANSWERS.json`. It is intentionally incomplete only at `video_url`.
+
+- `27945` — `Individual`
+- `27946` — `["Taiwan"]`
+- `27947` — `Work & Productivity`
+- `27948` — `https://github.com/icekree/million-revenue-os`
+- `27949` — no-login judge instructions for the decision gate, dashboard, local CSV checker, and fictional sample
+- `27950` — `019f77c7-deb5-7c72-81e2-45fbc03d8a78`
+
+Do not call the final submission action until the public YouTube URL has replaced the null value and the owner has explicitly confirmed the official rules.

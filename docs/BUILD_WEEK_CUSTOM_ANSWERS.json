@@ -1,0 +1,35 @@
+{
+  "challenge_slug": "openai",
+  "project": "1352895",
+  "custom_answers": [
+    {
+      "submission_field_id": 27945,
+      "value": "Individual"
+    },
+    {
+      "submission_field_id": 27946,
+      "value": [
+        "Taiwan"
+      ]
+    },
+    {
+      "submission_field_id": 27947,
+      "value": "Work & Productivity"
+    },
+    {
+      "submission_field_id": 27948,
+      "value": "https://github.com/icekree/million-revenue-os"
+    },
+    {
+      "submission_field_id": 27949,
+      "value": "Open https://million-revenue-os.kreejin.chatgpt.site/build-week. No credentials are required. In the decision gate, select all four scenarios to inspect EXECUTE, STOP, and OWNER GATE. Then open the operating dashboard and the local-first CSV checker. The fictional sample package is available at https://million-revenue-os.kreejin.chatgpt.site/shopify-csv-audit-sample."
+    },
+    {
+      "submission_field_id": 27950,
+      "value": "019f77c7-deb5-7c72-81e2-45fbc03d8a78"
+    }
+  ],
+  "video_url": null,
+  "video_blocker": "CQ-2026-07-19-04",
+  "submit_only_after": "The owner explicitly confirms the official rules as a binding contract."
+}
