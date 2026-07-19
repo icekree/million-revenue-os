@@ -12,7 +12,9 @@ Status: deploy and video preparation in progress. Do not perform the final Devpo
 - Production system: https://million-revenue-os.kreejin.chatgpt.site/
 - Public repository: https://github.com/icekree/million-revenue-os
 - Devpost draft: https://devpost.com/software/revenue-os
-- Demo video: pending
+- Local demo video: `output/playwright/revenue-os-build-week-demo.mp4`
+- Video validation: 2:30.96, H.264 1280×720, AAC English audio, SHA-256 `32bb8c999bc2d882dc9822c13bb72be11e72ac9f132d0d46e7995e4d387e8388`
+- YouTube URL: pending manual upload because the authenticated Studio page timed out on three distinct control paths
 - Primary Codex session ID: `019f77c7-deb5-7c72-81e2-45fbc03d8a78`
 
 ## Tagline
@@ -61,8 +63,8 @@ Target duration: 2 minutes 35 seconds.
 - [ ] Production `/build-week` path deployed and verified.
 - [x] Public sanitized repository created, licensed, and build-tested from a fresh export.
 - [ ] README includes setup, sample data, Codex decisions, and GPT-5.6 contribution.
-- [ ] Public or unlisted YouTube video is under three minutes and has English audio.
-- [ ] Video visibly demonstrates working product and explains Codex plus GPT-5.6.
+- [x] Local video is under three minutes, has English audio, and visibly demonstrates the working product plus Codex and GPT-5.6.
+- [ ] Video is uploaded to YouTube with Public visibility and its URL is added to Devpost.
 - [ ] Devpost project has name, tagline, description, built-with list, live URL, repository URL, and video.
 - [ ] Custom fields use Individual, Taiwan, Work & Productivity, repository URL, live URL, and exact session ID.
 - [ ] Final submission is not a draft.
