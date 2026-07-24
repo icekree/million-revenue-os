@@ -26,7 +26,9 @@ The judge path is public and requires no account, private data, paid API, or tes
 
 ## Paid diagnostic openings
 
-Three fixed-scope, 24-hour diagnostics are available:
+Four fixed-scope, 24-hour diagnostics are available. The current commercial
+focus is the Shopify shipping-cost reconciliation; the other offers remain
+available but are not being actively expanded.
 
 - [Website enquiry / booking leakage diagnostic](https://million-revenue-os.kreejin.chatgpt.site/booking-offer) — CNY 500 or USD 75.
 - [Shopify CSV pre-import audit](https://million-revenue-os.kreejin.chatgpt.site/shopify-csv-audit) — CNY 500 or USD 75.
